@@ -38,3 +38,24 @@ function operate(num1, num2, operation) {
       break;
   }
 }
+
+const keys = document.querySelector(".keys");
+const createCalculatorKeys = () => {
+  for (let i = 9; i >= 0; i--) {
+    const key = document.createElement("button");
+    key.classList = "key";
+    key.textContent = i;
+    keys.appendChild(key);
+  }
+
+  const decimalKey = document.createElement("button");
+  decimalKey.classList = "key";
+  decimalKey.textContent = ".";
+  keys.appendChild(decimalKey);
+
+  const deleteKey = document.createElement("button");
+  deleteKey.classList = "key delete";
+  deleteKey.textContent = "DEL";
+  keys.appendChild(deleteKey);
+};
+createCalculatorKeys();

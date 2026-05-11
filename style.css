@@ -1,0 +1,106 @@
+/*  RESET CSS */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-size: 16px;
+}
+
+ol,
+ul {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* GENERAL */
+main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  height: 100vh;
+}
+
+.calculator-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  width: 400px;
+  padding: 20px;
+  border: 1px solid #303030;
+}
+
+.display {
+  padding: 0.5rem;
+  font-size: 32px;
+  text-align: end;
+  background-color: #303030;
+  color: #fff;
+  border-radius: 0.125rem;
+}
+
+.keyboard {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.keys {
+  display: flex;
+  flex-direction: row-reverse;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.operators {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.controllers {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.key {
+  padding: 1.5rem;
+  border: 1px solid #202020;
+  border-radius: 0.125rem;
+  min-width: 83px;
+  width: 100%;
+  font-size: 1.125rem;
+}
+
+.key:hover {
+  filter: brightness(0.85);
+}
+
+.keys .key {
+  background-color: #fff;
+  width: calc((100% - 1rem) / 3);
+}
+
+.operator {
+  background-color: #f8c51b;
+  font-size: 1.5rem;
+}
+
+.control {
+  background-color: #aaaaaa;
+  font-size: 1.5rem;
+}
