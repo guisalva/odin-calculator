@@ -59,7 +59,7 @@ main {
   gap: 0.5rem;
 }
 
-.keys {
+.general {
   display: flex;
   flex-direction: row-reverse;
   flex-wrap: wrap;
@@ -90,7 +90,7 @@ main {
   filter: brightness(0.85);
 }
 
-.keys .key {
+.general .key {
   background-color: #fff;
   width: calc((100% - 1rem) / 3);
 }
